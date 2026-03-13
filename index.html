@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mom's Birthday Surprise</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div id="page1" class="container">
+<h1 class="title">Hey Mummy 💖</h1>
+<p class="subtitle">I made something special for you</p>
+<div class="gift" onclick="openGift()">🎁</div>
+<p class="hint">Tap the gift</p>
+</div>
+
+<!-- PAGE 2 -->
+<div id="letterPage" class="container hidden">
+<h1 class="title">A Letter For You 💌</h1>
+<p id="letterText" class="letter"></p>
+<button class="btn" onclick="goCake()">Next 🎂</button>
+</div>
+
+<!-- PAGE 3 -->
+<div id="cakePage" class="container hidden">
+<h1 class="title">Birthday Cake 🎂</h1>
+
+<div class="cakeRow">
+<div id="cake">🎂</div>
+<div id="bigCandle">🕯️</div>
+</div>
+
+<button class="btn" onclick="blow()">Blow Candles</button>
+
+<br><br>
+
+<button class="btn" onclick="goQuiz()">Next Quiz 🎮</button>
+</div>
+
+<!-- PAGE 4 -->
+<div id="quizPage" class="container hidden">
+<h1 class="title">Fun Quiz 🎮</h1>
+
+<p id="question"></p>
+
+<div id="answers"></div>
+
+<p id="result"></p>
+</div>
+
+<!-- PAGE 5 -->
+<div id="photoPage" class="container hidden">
+
+<h1 class="title">Our Memories 📸</h1>
+
+<img id="photo" src="photo1.jpg">
+
+<p class="subtitle">Love you Amma 💖</p>
+
+<button id="finalSurpriseBtn" class="btn finalBtn hidden" onclick="goFinal()">
+🎉 One Last Surprise Awaits You!
+</button>
+
+</div>
+
+<!-- FINAL PAGE -->
+<div id="finalPage" class="finalPage hidden">
+
+<canvas id="fireworks"></canvas>
+
+<div id="sparkles"></div>
+
+<h1 class="finalTitle">Happy Birthday AMMA 💖</h1>
+
+<p class="finalMessage"></p>
+
+<p id="momGlow" class="momGlow hidden">I ❤️ MOM</p>
+
+</div>
+
+<!-- MUSIC -->
+<audio id="music" src="birthday.mp3"></audio>
+
+<script src="script.js"></script>
+<div id="bgHearts"></div>
+</body>
+</html>

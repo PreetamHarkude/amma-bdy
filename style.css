@@ -1,0 +1,281 @@
+/* GLOBAL */
+body{
+margin:0;
+font-family:Poppins, sans-serif;
+background:linear-gradient(135deg,#ff9a9e,#fad0c4,#fad0ff);
+background-size:300% 300%;
+animation:bgMove 12s ease infinite;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+overflow:hidden;
+}
+
+@keyframes bgMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.container{
+background:rgba(255,255,255,0.95);
+backdrop-filter:blur(10px);
+padding:45px;
+border-radius:30px;
+width:90%;
+max-width:420px;
+text-align:center;
+box-shadow:0 25px 60px rgba(0,0,0,0.2),0 0 20px rgba(255,255,255,0.4) inset;
+animation:fade 0.8s ease;
+transition:transform 0.3s;
+}
+
+.container:hover{transform:translateY(-5px);}
+
+.hidden{display:none !important;}
+
+.title{
+color:#ff4d8d;
+font-size:34px;
+font-weight:700;
+text-shadow:0 2px 10px rgba(255,77,141,0.4);
+}
+
+.subtitle{color:#666;}
+
+.letter{
+background:#fff0f5;
+padding:15px;
+border-radius:15px;
+line-height:1.6;
+}
+
+/* GIFT */
+
+.gift{
+font-size:110px;
+cursor:pointer;
+transition:0.4s;
+filter:drop-shadow(0 10px 15px rgba(0,0,0,0.3));
+}
+
+.gift:hover{transform:scale(1.25) rotate(8deg);}
+
+.hint{color:#777;}
+
+/* BUTTONS */
+
+.btn{
+margin:12px;
+padding:12px 26px;
+border:none;
+border-radius:30px;
+background:linear-gradient(45deg,#ff4d8d,#ff7eb3);
+color:white;
+cursor:pointer;
+font-size:15px;
+font-weight:500;
+box-shadow:0 10px 20px rgba(0,0,0,0.25);
+transition:all 0.3s ease;
+}
+
+.btn:hover{
+transform:translateY(-3px) scale(1.05);
+box-shadow:0 15px 30px rgba(0,0,0,0.35);
+}
+
+/* CAKE */
+
+#cake{
+font-size:170px;
+margin:30px;
+animation:cakeBounce 2.5s infinite ease-in-out;
+filter:drop-shadow(0 10px 20px rgba(0,0,0,0.3));
+}
+
+.cakeRow{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:40px;
+margin:30px 0;
+}
+
+#bigCandle{
+font-size:140px;
+transition:0.4s;
+}
+
+@keyframes cakeBounce{
+0%,100%{transform:translateY(0)}
+50%{transform:translateY(-10px)}
+}
+
+@keyframes fade{
+from{opacity:0;transform:translateY(20px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+/* PHOTO */
+
+#photo{
+width:260px;
+border-radius:15px;
+box-shadow:0 10px 20px rgba(0,0,0,0.25);
+opacity:1;
+transition:opacity 1.2s ease-in-out;
+}
+
+.fadeOut{
+opacity:0;
+}
+
+/* FINAL PAGE */
+
+.finalPage{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:radial-gradient(circle at center,#ffe6f0,#ffccf2,#ffd6ff);
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+text-align:center;
+z-index:1000;
+}
+
+.finalTitle{
+font-size:60px;
+color:#ff3f8e;
+text-shadow:0 0 20px rgba(255,77,141,0.6);
+margin-bottom:20px;
+animation:glow 2s infinite alternate;
+position:relative;
+z-index:2;
+}
+
+.finalMessage{
+font-size:22px;
+color:#444;
+max-width:500px;
+line-height:1.7;
+margin-bottom:40px;
+position:relative;
+z-index:2;
+}
+
+/* FIREWORKS */
+
+canvas#fireworks{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+z-index:0;
+}
+
+/* SPARKLES */
+
+#sparkles{
+position:absolute;
+width:100%;
+height:100%;
+top:0;
+left:0;
+pointer-events:none;
+overflow:hidden;
+z-index:1;
+}
+
+.sparkle{
+position:absolute;
+font-size:15px;
+opacity:0.8;
+animation:sparkleUp 2s linear forwards;
+}
+
+@keyframes sparkleUp{
+0%{transform:translateY(0) scale(1);opacity:1;}
+50%{transform:translateY(-30px) scale(1.2);opacity:0.9;}
+100%{transform:translateY(-80px) scale(0.8);opacity:0;}
+}
+
+/* HEART RAIN */
+
+.rainHeart{
+position:fixed;
+top:-50px;
+font-size:25px;
+animation:heartFall linear forwards;
+}
+
+@keyframes heartFall{
+0%{transform:translateY(-50px);opacity:1;}
+100%{transform:translateY(110vh);opacity:0;}
+}
+
+/* FINAL BUTTON */
+
+.finalBtn{
+display:block;
+margin:25px auto 0 auto;
+padding:15px 30px;
+font-size:16px;
+background:linear-gradient(45deg,#ff4d8d,#ff7eb3);
+color:white;
+border-radius:30px;
+border:none;
+cursor:pointer;
+font-weight:600;
+box-shadow:0 10px 20px rgba(0,0,0,0.25);
+transition:all 0.3s ease;
+}
+
+.finalBtn:hover{
+transform:translateY(-3px) scale(1.05);
+box-shadow:0 15px 30px rgba(0,0,0,0.35);
+}
+
+/* MOM GLOW */
+
+.momGlow{
+font-size:80px;
+color:#ff3f8e;
+opacity:0;
+text-shadow:0 0 20px #ff4d8d,0 0 60px #ff99cc;
+animation:momGlowAppear 3s forwards;
+}
+
+@keyframes momGlowAppear{
+0%{opacity:0;transform:scale(.5)}
+100%{opacity:1;transform:scale(1)}
+}
+#bgHearts{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+z-index:-1;
+overflow:hidden;
+}
+
+.bgHeart{
+position:absolute;
+font-size:20px;
+opacity:0.4;
+animation:floatHeart linear infinite;
+}
+
+@keyframes floatHeart{
+0%{transform:translateY(100vh);}
+100%{transform:translateY(-20vh);}
+}
